@@ -1,0 +1,33 @@
+# Terraform state, plans, and local provider data
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.rc
+.terraformrc
+
+# Local backend and variable files
+**/backend.hcl
+**/*.tfvars
+**/*.tfvars.json
+!**/*.tfvars.example
+
+# Local/editor and application artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+target/
+node_modules/
+dist/
+coverage/
+__pycache__/
+.venv/
+venv/

@@ -1,0 +1,6 @@
+bucket       = "REPLACE_WITH_BOOTSTRAP_STATE_BUCKET_NAME"
+key          = "networking/dev/terraform.tfstate"
+region       = "us-east-1"
+dynamodb_table = "REPLACE_WITH_BOOTSTRAP_LOCK_TABLE_NAME"
+encrypt      = true
+profile        = "aws-learning"
